@@ -1,0 +1,115 @@
+.inputContainer{
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.inputContainer input {
+  flex: 1;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: larger;
+}
+.inputContainer button {
+  font-size:30px;
+  padding: 15px;
+  background-color: blue;
+  color: white;
+}
+.inputTwo {
+  display: flex;
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: larger;
+  box-sizing: border-box;
+}
+.inputTwo::placeholder{
+  font-size:20px;
+}
+.inputOne::placeholder{
+  font-size: 20px;
+}
+
+.listItem {
+  display: grid;
+  grid-template-columns: 30px 1fr auto; 
+  gap: 15px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+button{
+ background-color:blue; 
+border: none;
+color: white; 
+}
+label{
+background-color:blue;
+color: white;
+font-weight: bold;
+}
+h1{
+  text-align: center;
+  color: red;
+}
+p{
+  text-align: center;
+  color: green;
+  font-weight: bolder;
+  font-size: larger;
+}
+
+@media(max-width:768px){
+  .inputContainer{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+  .inputContainer input{
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    box-sizing: border-box;
+  }
+  .inputContainer button{
+    width: 100%;
+    padding: 15px;
+    font-size: 20px;
+  }
+  .inputTwo{
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    box-sizing: border-box;
+  }
+  .listItem{
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  .listItem label{
+    font-size: 18px;
+  }
+  .listItem button{
+    grid-column: 1/3;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+  }
+  h1{
+    font-size: 30px;
+  }
+  p{
+    font-size: 18px;
+  }
+  label{
+    font-size: 18px;
+  }
+  button{
+    font-size: 18px;
+  }
+}
